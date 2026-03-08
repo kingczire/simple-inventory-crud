@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SimpleInventory</string>
+
+    <string-array name="inventory_categories">
+        <item>Electronics</item>
+        <item>Clothing</item>
+        <item>Food &amp; Beverage</item>
+        <item>Home &amp; Garden</item>
+    </string-array>
+</resources>
